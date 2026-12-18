@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuidados com a sua vela · Casa Ayla</title>
+  <meta name="description" content="Guia de cuidados das velas Casa Ayla: primeira queima, pavio, segurança, aromas e dúvidas frequentes.">
+  <link rel="icon" type="image/png" href="assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Barra de anúncio -->
+  <div class="announce">
+    <p><span>✦</span> Encomendas de Natal abertas <span class="dot">·</span> Feitas à mão em Niterói – RJ <span>✦</span></p>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="header" id="top">
+    <div class="header__inner">
+      <button class="icon-btn menu-btn" aria-label="Abrir menu" data-menu-open>
+        <svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+      </button>
+      <nav class="nav nav--left" aria-label="Principal">
+        <a href="index.html#colecao">Coleção</a>
+        <a href="index.html#natal">Natal</a>
+        <a href="index.html#manteiga">Manteiga</a>
+      </nav>
+      <a href="index.html" class="brand" aria-label="Casa Ayla — início">
+        <img src="assets/img/logo.png" alt="Casa Ayla — Aromas, Cuidado, Aconchego">
+      </a>
+      <nav class="nav nav--right" aria-label="Institucional">
+        <a href="sobre.html">Sobre</a>
+        <a href="cuidados.html">Cuidados</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+      <button class="icon-btn cart-btn" aria-label="Abrir sacola" data-cart-open>
+        <svg viewBox="0 0 24 24"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobile -->
+  <div class="mobile-menu" data-menu>
+    <button class="icon-btn mobile-menu__close" aria-label="Fechar menu" data-menu-close>
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <img src="assets/img/logo.png" alt="" class="mobile-menu__logo">
+    <a href="index.html#colecao">Coleção</a>
+    <a href="index.html#natal">Natal</a>
+    <a href="index.html#manteiga">Vela de Manteiga</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="cuidados.html">Cuidados</a>
+    <a href="contato.html">Contato</a>
+  </div>
+
+  <main class="page page--cuidados">
+    <!-- Hero -->
+    <section class="phero">
+      <div class="phero__text reveal">
+        <p class="crumbs"><a href="index.html">Início</a><span>✦</span>Cuidados</p>
+        <p class="eyebrow">Guia de cuidados</p>
+        <h1>O ritual da<br><em>sua vela</em></h1>
+        <p class="phero__lead">Pequenos gestos fazem a chama durar mais, queimar por igual e perfumar a casa do jeito certo. Separamos tudo o que você precisa saber para aproveitar cada hora de aconchego.</p>
+        <div class="hero__ctas">
+          <a href="#ritual" class="btn btn--dark">Ver o passo a passo</a>
+          <a href="#duvidas" class="btn btn--line">Dúvidas frequentes</a>
+        </div>
+      </div>
+      <div class="phero__media reveal">
+        <div class="arch"><img src="assets/img/slow-2.jpg" alt="Mão segurando uma vela Slow Down com flores secas"></div>
+        <div class="seal-wrap" aria-hidden="true"><svg class="seal" viewBox="0 0 150 150"><defs><path id="sealpath" d="M75 75m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><text><textPath href="#sealpath" textLength="358">AROMAS • CUIDADO • ACONCHEGO • FEITO À MÃO •</textPath></text></svg><div class="seal__core"><span><svg viewBox="0 0 40 40"><path d="M10 18h20v13a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3V18z"/><ellipse cx="20" cy="18" rx="10" ry="2.5"/><path d="M20 6c2 2.6 2.6 4.4 2 6a2.2 2.2 0 0 1-4 0c-.6-1.6 0-3.4 2-6z"/></svg></span></div></div>
+        <div class="phero__sprig"><svg class="sprig" viewBox="0 0 160 70" aria-hidden="true"><path d="M4 62C44 54 84 40 156 8"/><path d="M38 54c-5-12 1-22 13-27 4 12-1 22-13 27z"/><path d="M60 46c2-12 11-19 24-18-2 12-11 19-24 18z"/><path d="M82 37c-3-12 4-21 16-25 3 12-3 21-16 25z"/><path d="M104 27c3-11 12-16 24-14-3 11-12 16-24 14z"/><path d="M126 18c-2-9 4-16 14-17 1 9-5 16-14 17z"/></svg></div>
+      </div>
+    </section>
+
+    <!-- Números -->
+    <section class="stats" aria-label="Medidas importantes">
+      <div class="stats__inner">
+        <div class="stat reveal"><strong>25<small>h</small></strong><span>de queima</span><em>vela de 100 g</em></div>
+        <div class="stat reveal"><strong>40<small>h</small></strong><span>de queima</span><em>vela de 200 g</em></div>
+        <div class="stat reveal"><strong>5<small>mm</small></strong><span>de pavio</span><em>antes de cada uso</em></div>
+        <div class="stat reveal"><strong>1<small>cm</small></strong><span>de cera no fundo</span><em>hora de apagar</em></div>
+      </div>
+    </section>
+
+    <!-- Ritual -->
+    <section class="section" id="ritual">
+      <header class="section__head reveal">
+        <p class="eyebrow">Passo a passo</p>
+        <h2>Cinco gestos de <em>cuidado</em></h2>
+        <div class="ornament"><svg class="sprig sprig--flip" viewBox="0 0 160 70" aria-hidden="true"><path d="M4 62C44 54 84 40 156 8"/><path d="M38 54c-5-12 1-22 13-27 4 12-1 22-13 27z"/><path d="M60 46c2-12 11-19 24-18-2 12-11 19-24 18z"/><path d="M82 37c-3-12 4-21 16-25 3 12-3 21-16 25z"/><path d="M104 27c3-11 12-16 24-14-3 11-12 16-24 14z"/><path d="M126 18c-2-9 4-16 14-17 1 9-5 16-14 17z"/></svg><i>✦</i><svg class="sprig" viewBox="0 0 160 70" aria-hidden="true"><path d="M4 62C44 54 84 40 156 8"/><path d="M38 54c-5-12 1-22 13-27 4 12-1 22-13 27z"/><path d="M60 46c2-12 11-19 24-18-2 12-11 19-24 18z"/><path d="M82 37c-3-12 4-21 16-25 3 12-3 21-16 25z"/><path d="M104 27c3-11 12-16 24-14-3 11-12 16-24 14z"/><path d="M126 18c-2-9 4-16 14-17 1 9-5 16-14 17z"/></svg></div>
+      </header>
+      <div class="ritual">
+        <div class="rstep reveal">
+          <div class="rstep__img"><img src="assets/img/bloom-4.jpg" alt="Vela Let It Bloom sendo acesa" loading="lazy"></div>
+          <div class="rstep__icon"><svg viewBox="0 0 40 40"><path d="M10 18h20v13a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3V18z"/><ellipse cx="20" cy="18" rx="10" ry="2.5"/><path d="M20 6c2 2.6 2.6 4.4 2 6a2.2 2.2 0 0 1-4 0c-.6-1.6 0-3.4 2-6z"/></svg></div>
+          <div class="rstep__body">
+            <span class="rstep__num">01</span>
+            <h3>A primeira queima</h3>
+            <p>Na primeira vez, deixe a vela acesa até a cera derreter de ponta a ponta — cerca de 2 horas. Assim ela queima por igual nas próximas vezes.</p>
+            <span class="rstep__tip">≈ 2 horas</span>
+          </div>
+        </div>
+        <div class="rstep rstep--alt reveal">
+          <div class="rstep__body">
+            <span class="rstep__num">02</span>
+            <h3>Apare o pavio</h3>
+            <p>Antes de reacender, corte o pavio em cerca de 5 mm. A chama fica mais bonita, estável e limpa.</p>
+            <span class="rstep__tip">≈ 5 mm</span>
+          </div>
+          <div class="rstep__icon"><svg viewBox="0 0 40 40"><circle cx="12" cy="29" r="5"/><circle cx="28" cy="29" r="5"/><path d="M15 25L29 6M25 25L11 6"/></svg></div>
+          <div class="rstep__img"><img src="assets/img/stars-3.jpg" alt="Vela Reach for the Stars vista de cima" loading="lazy"></div>
+        </div>
+        <div class="rstep reveal">
+          <div class="rstep__img"><img src="assets/img/life-2.jpg" alt="Amigas acendendo velas na sala" loading="lazy"></div>
+          <div class="rstep__icon"><svg viewBox="0 0 40 40"><path d="M4 20s6-10 16-10 16 10 16 10-6 10-16 10S4 20 4 20z"/><circle cx="20" cy="20" r="4.5"/></svg></div>
+          <div class="rstep__body">
+            <span class="rstep__num">03</span>
+            <h3>Sempre por perto</h3>
+            <p>Nunca deixe a vela acesa sem ninguém por perto. Mantenha longe de cortinas, crianças e animais.</p>
+            <span class="rstep__tip">Segurança em 1º lugar</span>
+          </div>
+        </div>
+        <div class="rstep rstep--alt reveal">
+          <div class="rstep__body">
+            <span class="rstep__num">04</span>
+            <h3>Hora de apagar</h3>
+            <p>Quando restar cerca de 1 cm de cera no fundo do pote, é hora de se despedir: apague e não acenda mais.</p>
+            <span class="rstep__tip">≈ 1 cm</span>
+          </div>
+          <div class="rstep__icon"><svg viewBox="0 0 40 40"><rect x="11" y="8" width="18" height="26" rx="3"/><path d="M11 28h18"/><path d="M33 28v6M31 28h4M31 34h4"/></svg></div>
+          <div class="rstep__img"><img src="assets/img/wish-2.jpg" alt="Vela Make a Wish acesa vista de cima" loading="lazy"></div>
+        </div>
+        <div class="rstep reveal">
+          <div class="rstep__img"><img src="assets/img/slow-4.jpg" alt="Vela com tampa de madeira na palma da mão" loading="lazy"></div>
+          <div class="rstep__icon"><svg viewBox="0 0 40 40"><path d="M14 8h12v4H14z"/><path d="M13 12h14c3 2 5 5 5 8v11a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V20c0-3 2-6 5-8z"/><path d="M15 26a5 5 0 0 1 9-2M25 27a5 5 0 0 1-9 2"/></svg></div>
+          <div class="rstep__body">
+            <span class="rstep__num">05</span>
+            <h3>Tampe e reaproveite</h3>
+            <p>Toda vela acompanha tampa de madeira para guardar entre um uso e outro. E quando ela acabar, o pote de vidro ganha uma nova vida na sua casa.</p>
+            <span class="rstep__tip">Pote reutilizável</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faça / Evite -->
+    <section class="dodont">
+      <div class="dd dd--do reveal">
+        <p class="eyebrow">Faça</p>
+        <h3>Para brilhar <em>mais</em></h3>
+        <ul>
+          <li><b>✓</b>Deixe derreter toda a superfície na primeira queima.</li>
+          <li><b>✓</b>Apare o pavio em cerca de 5 mm antes de acender.</li>
+          <li><b>✓</b>Guarde com a tampa de madeira entre os usos.</li>
+          <li><b>✓</b>Reaproveite o pote de vidro quando a vela acabar.</li>
+        </ul>
+        <div class="dd__sprig"><svg class="sprig" viewBox="0 0 160 70" aria-hidden="true"><path d="M4 62C44 54 84 40 156 8"/><path d="M38 54c-5-12 1-22 13-27 4 12-1 22-13 27z"/><path d="M60 46c2-12 11-19 24-18-2 12-11 19-24 18z"/><path d="M82 37c-3-12 4-21 16-25 3 12-3 21-16 25z"/><path d="M104 27c3-11 12-16 24-14-3 11-12 16-24 14z"/><path d="M126 18c-2-9 4-16 14-17 1 9-5 16-14 17z"/></svg></div>
+      </div>
+      <div class="dd dd--dont reveal">
+        <p class="eyebrow" style="color:var(--sand)">Evite</p>
+        <h3>Para cuidar <em>de todos</em></h3>
+        <ul>
+          <li><b>✕</b>Deixar a vela acesa sem supervisão.</li>
+          <li><b>✕</b>Acender perto de cortinas, crianças ou animais.</li>
+          <li><b>✕</b>Queimar até o fim — apague com cerca de 1 cm de cera.</li>
+          <li><b>✕</b>Reacender sem aparar o pavio.</li>
+        </ul>
+        <div class="dd__sprig"><svg class="sprig" viewBox="0 0 160 70" aria-hidden="true"><path d="M4 62C44 54 84 40 156 8"/><path d="M38 54c-5-12 1-22 13-27 4 12-1 22-13 27z"/><path d="M60 46c2-12 11-19 24-18-2 12-11 19-24 18z"/><path d="M82 37c-3-12 4-21 16-25 3 12-3 21-16 25z"/><path d="M104 27c3-11 12-16 24-14-3 11-12 16-24 14z"/><path d="M126 18c-2-9 4-16 14-17 1 9-5 16-14 17z"/></svg></div>
+      </div>
+    </section>
+
+    <!-- Cuidados especiais -->
+    <section class="special">
+      <header class="section__head section__head--light reveal">
+        <p class="eyebrow">Edição de Natal</p>
+        <h2 style="color:#F8EEDD">Cuidados <em style="color:var(--gold)">especiais</em></h2>
+        <p class="section__sub">Algumas peças pedem um carinho a mais.</p>
+      </header>
+      <div class="special__grid">
+        <article class="scard reveal">
+          <div class="scard__img"><img src="assets/img/manteiga-3.jpg" alt="Vela de manteiga na tábua com pães" loading="lazy"></div>
+          <div class="scard__body">
+            <small>Vela comestível</small>
+            <h3>Vela de Manteiga</h3>
+            <ul>
+              <li>Mantenha refrigerada até a hora de servir.</li>
+              <li>Acenda e deixe derreter aos poucos — cerca de 2 horas.</li>
+              <li>Passe a manteiga derretida no pão ou nas torradas.</li>
+              <li>Não consuma o pavio e não deixe acesa sem supervisão.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="scard reveal">
+          <div class="scard__img"><img src="assets/img/especial-3.jpg" alt="Vela Especial de Natal com pavio de madeira" loading="lazy"></div>
+          <div class="scard__body">
+            <small>Pavio de madeira</small>
+            <h3>Especial de Natal</h3>
+            <ul>
+              <li>O pavio de madeira crepita ao queimar — é o charme dela.</li>
+              <li>Na primeira queima, derreta toda a superfície.</li>
+              <li>Mantenha o pavio curto antes de reacender.</li>
+              <li>Pote de vidro fosco para reaproveitar depois.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="scard reveal">
+          <div class="scard__img"><img src="assets/img/sagrada-1.jpg" alt="Vela escultura Sagrada Família" loading="lazy"></div>
+          <div class="scard__body">
+            <small>Velas esculturas</small>
+            <h3>Sagrada Família &amp; Quebra-Nozes</h3>
+            <ul>
+              <li>Moldadas uma a uma, para enfeitar e também acender.</li>
+              <li>Ao acender, apoie sobre um pratinho ou base firme.</li>
+              <li>Pequenas variações tornam cada peça única.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Aromas -->
+    <section class="section">
+      <header class="section__head reveal">
+        <p class="eyebrow">Escolha o seu</p>
+        <h2>Dois aromas, <em>dois climas</em></h2>
+        <p class="section__sub">Todos os modelos da Coleção Assinatura estão disponíveis em Lavanda ou Baunilha.</p>
+      </header>
+      <div class="aromas">
+        <div class="aroma aroma--lav reveal">
+          <svg viewBox="0 0 100 100"><path d="M50 96V26"/><path d="M50 74c-12-8-18-22-16-38M50 74c12-8 18-22 16-38"/><ellipse cx="50" cy="14" rx="3.5" ry="6"/><ellipse cx="45" cy="25" rx="3.5" ry="6" transform="rotate(-20 45 25)"/><ellipse cx="55" cy="25" rx="3.5" ry="6" transform="rotate(20 55 25)"/><ellipse cx="45" cy="38" rx="3.5" ry="6" transform="rotate(-20 45 38)"/><ellipse cx="55" cy="38" rx="3.5" ry="6" transform="rotate(20 55 38)"/><ellipse cx="32" cy="30" rx="3" ry="5" transform="rotate(-25 32 30)"/><ellipse cx="68" cy="30" rx="3" ry="5" transform="rotate(25 68 30)"/></svg>
+          <p class="eyebrow">Floral · Herbal</p>
+          <h3>Lavanda</h3>
+          <p>Suave e calmante, para desacelerar no fim do dia, ler um livro ou preparar o quarto para descansar.</p>
+          <div class="aroma__notes"><span>Relaxar</span><span>Quarto</span><span>Fim de tarde</span></div>
+        </div>
+        <div class="aroma aroma--van reveal">
+          <svg viewBox="0 0 100 100"><path d="M28 94c3-26 9-46 22-64"/><path d="M38 96c2-24 8-42 19-58"/><ellipse cx="68" cy="14" rx="6" ry="10"/><ellipse cx="80" cy="26" rx="10" ry="6"/><ellipse cx="68" cy="38" rx="6" ry="10"/><ellipse cx="56" cy="26" rx="10" ry="6"/><circle cx="68" cy="26" r="4"/></svg>
+          <p class="eyebrow">Doce · Envolvente</p>
+          <h3>Baunilha</h3>
+          <p>Quentinha e acolhedora, deixa a casa com cheiro de abraço — perfeita para a sala e para receber quem você ama.</p>
+          <div class="aroma__notes"><span>Aconchego</span><span>Sala</span><span>Receber</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="duvidas" style="padding-top:20px">
+      <header class="section__head reveal">
+        <p class="eyebrow">Dúvidas frequentes</p>
+        <h2>Ficou alguma <em>pergunta?</em></h2>
+      </header>
+      <div class="faq reveal" data-faq>
+        <details open><summary>Quanto tempo dura cada vela?</summary><p>A vela de 100 g rende cerca de 25 horas de queima e a de 200 g, cerca de 40 horas — seguindo os cuidados desta página.</p></details>
+        <details><summary>Posso escolher o aroma?</summary><p>Sim! Todos os modelos da Coleção Assinatura estão disponíveis em Lavanda ou Baunilha. É só escolher na hora de adicionar à sacola.</p></details>
+        <details><summary>Quais modelos têm opções de cor?</summary><p>Write Your Story e Happy Soul podem ser feitas em verde, amarelo, marrom, rosa ou azul.</p></details>
+        <details><summary>Por que a minha vela está um pouquinho diferente da foto?</summary><p>Cada peça é feita à mão, uma a uma. Pequenas variações de cor, brilho e formato fazem parte do processo artesanal e tornam cada vela única.</p></details>
+        <details><summary>O que vem junto com a vela?</summary><p>Todas as velas aromáticas vêm em pote de vidro, com tampa de madeira e pavio de algodão encerado.</p></details>
+        <details><summary>A vela de manteiga precisa ficar na geladeira?</summary><p>Sim. Mantenha refrigerada até a hora de servir. Depois é só acender, deixar derreter e aproveitar com pão ou torradas — lembrando de não consumir o pavio.</p></details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta reveal">
+      <img src="assets/img/story-5.jpg" alt="" loading="lazy">
+      <div class="cta__inner">
+        <p class="eyebrow">Pronta para acender?</p>
+        <h2>Escolha a vela do <em>seu ritual</em></h2>
+        <p>Feitas à mão, em Lavanda ou Baunilha, para cada momento do seu dia.</p>
+        <div class="cta__btns">
+          <a href="index.html#colecao" class="btn btn--light">Ver a coleção</a>
+          <a href="contato.html" class="btn btn--line">Falar com a gente</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/img/logo-light.png" alt="Casa Ayla" class="footer__logo">
+    <nav>
+      <a href="index.html#colecao">Coleção</a><a href="index.html#natal">Natal</a><a href="index.html#manteiga">Manteiga</a><a href="sobre.html">Sobre</a><a href="cuidados.html">Cuidados</a><a href="contato.html">Contato</a>
+    </nav>
+    <p>Niterói · RJ &nbsp;·&nbsp; © 2026 Casa Ayla. Aromas · Cuidado · Aconchego.</p>
+  </footer>
+
+  <!-- Modal de produto -->
+  <div class="overlay" data-overlay></div>
+  <dialog class="pmodal" data-pmodal aria-labelledby="pm-title">
+    <button class="icon-btn pmodal__close" aria-label="Fechar" data-pmodal-close>
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="pmodal__gallery">
+      <div class="pmodal__main"><img data-pm-main alt=""></div>
+      <div class="pmodal__thumbs" data-pm-thumbs></div>
+    </div>
+    <div class="pmodal__info">
+      <p class="eyebrow" data-pm-num></p>
+      <h2 id="pm-title" data-pm-name></h2>
+      <p class="pmodal__pt" data-pm-pt></p>
+      <p class="pmodal__price" data-pm-price></p>
+      <p class="pmodal__desc" data-pm-desc></p>
+      <div data-pm-options></div>
+      <div class="buy-row">
+        <div class="qty" data-pm-qty>
+          <button aria-label="Diminuir">−</button><span>1</span><button aria-label="Aumentar">+</button>
+        </div>
+        <button class="btn btn--dark btn--block" data-pm-add>Adicionar à sacola</button>
+      </div>
+      <details class="acc" open>
+        <summary>Detalhes</summary>
+        <div data-pm-details></div>
+      </details>
+      <details class="acc">
+        <summary>Cuidados com a sua vela</summary>
+        <p>Na primeira queima, deixe acesa até derreter toda a superfície (cerca de 2 horas). Apare o pavio em cerca de 5 mm antes de cada uso. Nunca deixe a vela acesa sem supervisão. Apague quando restar cerca de 1 cm de cera.</p>
+      </details>
+    </div>
+  </dialog>
+
+  <!-- Sacola -->
+  <aside class="cart" data-cart aria-label="Sacola de compras" aria-hidden="true">
+    <div class="cart__head">
+      <h2>Sua sacola</h2>
+      <button class="icon-btn" aria-label="Fechar sacola" data-cart-close>
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="cart__body" data-cart-items></div>
+    <div class="cart__foot" data-cart-foot>
+      <label class="cart__note">
+        <span>Observações (opcional)</span>
+        <textarea rows="2" placeholder="Ex.: é para presente, data de retirada…" data-cart-note></textarea>
+      </label>
+      <div class="cart__total"><span>Subtotal</span><strong data-cart-total>R$ 0,00</strong></div>
+      <p class="cart__hint">O pedido é finalizado pelo WhatsApp. Pagamento via Pix: casaaylalojavelas@gmail.com</p>
+      <button class="btn btn--dark btn--block" data-checkout>
+        <svg viewBox="0 0 24 24" class="wa"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2L9.5 8.5"/></svg>
+        Finalizar pelo WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

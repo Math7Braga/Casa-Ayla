@@ -68,7 +68,7 @@
 
   /* ---------- Render: coleção assinatura ---------- */
   const gridA = $('[data-grid="assinatura"]');
-  gridA.innerHTML = PRODUCTS.filter((p) => p.group === 'assinatura').map((p) => `
+  if (gridA) gridA.innerHTML = PRODUCTS.filter((p) => p.group === 'assinatura').map((p) => `
     <article class="card reveal" data-id="${p.id}" data-tags="${p.tags.join(' ')}" tabindex="0">
       <div class="card__media">
         <span class="card__badge">${p.badge}</span>
@@ -84,7 +84,8 @@
     </article>`).join('');
 
   /* ---------- Render: Natal ---------- */
-  $('[data-grid="natal"]').innerHTML = PRODUCTS.filter((p) => p.group === 'natal').map((p) => {
+  const gridN = $('[data-grid="natal"]');
+  if (gridN) gridN.innerHTML = PRODUCTS.filter((p) => p.group === 'natal').map((p) => {
     const [int, dec] = p.price.toFixed(2).split('.');
     return `
     <article class="ncard reveal" data-id="${p.id}" tabindex="0">
@@ -132,7 +133,7 @@
       body.innerHTML = `<div class="cart__empty">
         <svg viewBox="0 0 40 40"><path d="M10 18h20v13a3 3 0 0 1-3 3H13a3 3 0 0 1-3-3V18z"/><ellipse cx="20" cy="18" rx="10" ry="2.5"/><path d="M20 6c2 2.6 2.6 4.4 2 6a2.2 2.2 0 0 1-4 0c-.6-1.6 0-3.4 2-6z"/></svg>
         <h3>Sua sacola está vazia</h3><p>Escolha uma vela e acenda um momento especial.</p>
-        <a href="#colecao" class="btn btn--line" data-cart-close>Ver coleção</a></div>`;
+        <a href="index.html#colecao" class="btn btn--line" data-cart-close>Ver coleção</a></div>`;
     } else {
       body.innerHTML = cart.map((c, i) => `
         <div class="citem">
@@ -302,7 +303,8 @@
     $('[data-butter-qty] span').textContent = butter.qty;
     $('[data-butter-price]').textContent = brl(butterPrice() * butter.qty);
   }
-  $('#manteiga').addEventListener('click', (e) => {
+  const hasButter = !!$('#manteiga');
+  if (hasButter) $('#manteiga').addEventListener('click', (e) => {
     const f = e.target.closest('[data-flavor]');
     const k = e.target.closest('[data-kit]');
     const th = e.target.closest('[data-butter-thumb]');
@@ -316,7 +318,7 @@
     }
     if (f || k || q) renderButter();
   });
-  $('[data-butter-add]').addEventListener('click', () => {
+  if (hasButter) $('[data-butter-add]').addEventListener('click', () => {
     const [kName, kDesc] = BUTTER.kits[butter.kit];
     const flavor = BUTTER.flavors[butter.flavor][0];
     addToCart({ key: `${BUTTER.id}|${butter.kit}|${butter.flavor}`, name: BUTTER.name, details: `${kName}: ${kDesc} · ${flavor}`, price: butterPrice(), qty: butter.qty, img: BUTTER.img });
@@ -369,6 +371,40 @@
     vio.observe(v);
   });
 
-  renderButter();
+  /* ---------- Link ativo no menu ---------- */
+  const page = location.pathname.split('/').pop() || 'index.html';
+  $$('.nav a, .mobile-menu a, .footer nav a').forEach((a) => {
+    if (a.getAttribute('href') === page) a.classList.add('is-current');
+  });
+
+  /* ---------- Acordeões exclusivos (FAQ) ---------- */
+  $$('[data-faq] details').forEach((d) => d.addEventListener('toggle', () => {
+    if (d.open) $$('[data-faq] details').forEach((o) => { if (o !== d) o.open = false; });
+  }));
+
+  /* ---------- Formulário de contato → WhatsApp ---------- */
+  const form = $('[data-contact-form]');
+  if (form) {
+    $$('[data-topic]', form).forEach((b) => b.addEventListener('click', () => {
+      $$('[data-topic]', form).forEach((o) => o.classList.toggle('is-active', o === b));
+      form.elements.topic.value = b.dataset.topic;
+    }));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const f = form.elements;
+      const name = f.name.value.trim();
+      const text = f.message.value.trim();
+      if (!name || !text) { toast('Preencha seu nome e a mensagem'); return; }
+      const msg = [
+        `Olá, Casa Ayla! ✨ Meu nome é ${name}.`,
+        `Assunto: ${f.topic.value}`,
+        f.date.value ? `Data desejada: ${new Date(f.date.value + 'T12:00').toLocaleDateString('pt-BR')}` : '',
+        '', text,
+      ].filter((l, i) => l || i > 2).join('\n');
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    });
+  }
+
+  if (hasButter) renderButter();
   renderCart();
 })();
